@@ -1,0 +1,16 @@
+import { LowerCasePipe, UpperCasePipe, TitleCasePipe, DecimalPipe, PercentPipe, CurrencyPipe } from '@angular/common';
+import { Component, signal } from '@angular/core';
+
+@Component({
+  selector: 'app-numbers-page.component',
+  imports: [DecimalPipe, PercentPipe, CurrencyPipe],
+  templateUrl: './numbers-page.component.html',
+})
+export default class NumbersPageComponent {
+
+
+  totalSells = signal(24_325_451.5567)
+  percent = signal(0.4856)
+
+
+}
