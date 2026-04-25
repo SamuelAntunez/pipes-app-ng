@@ -4,7 +4,7 @@ Esta es una aplicación desarrollada en **Angular** diseñada para explorar y de
 
 ## 🚀 Despliegue Online
 Puedes ver la aplicación funcionando en vivo y su estado de despliegue aquí:
-[Pipes App en Netlify](https://app.netlify.com/projects/pipes-app-samuel/overview)
+[Pipes App en Netlify](https://pipes-app-samuel.netlify.app/#/basic)
 
 ---
 
